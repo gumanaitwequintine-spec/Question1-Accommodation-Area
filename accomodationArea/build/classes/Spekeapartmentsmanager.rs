@@ -1,0 +1,4 @@
+SwimmingArea
+GymArea
+AccommodationArea
+SpekeApartmentsManager
